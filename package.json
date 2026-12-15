@@ -1,0 +1,13 @@
+{
+  "name": "give-upstream-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "main": "profile.js",
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node --test profile.test.js"
+  },
+  "dependencies": {
+    "polymer-dhozil": "1.0.2"
+  }
+}
